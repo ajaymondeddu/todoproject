@@ -228,3 +228,70 @@ body{
     background-color: transparent;
     cursor: pointer;
 }
+
+
+
+/* media code */
+
+/* Mobile layout (600px and narrower) */
+@media (max-width: 600px) {
+    .todo {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    .todo-form {
+        width: 100%;
+    }
+
+    .form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .form input {
+        width: 100%;
+        margin-right: 0;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .form button {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .task-display {
+        width: 100%;
+    }
+
+    .task-actions,
+    .edit-form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .task-text,
+    .update-text {
+        width: 100%;
+        margin-right: 0;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .btn-group {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .btn-update,
+    .btn-save,
+    .btn-cancel,
+    .btn-delete {
+        flex: 1;
+        width: auto;
+    }
+}
