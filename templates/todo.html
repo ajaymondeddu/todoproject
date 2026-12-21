@@ -35,7 +35,7 @@
                             <form action="{% url 'update' task.id %}" method="POST" class="edit-form">
                                 {% csrf_token %}
                                 <div>
-                                    <input class="update-text" type="text" name="title" value="{{ task.title }}" required>
+                                    <input class="update-text" type="text" name="title" value="{{ task.title }}" required autofocus onfocus="this.setSelectionRange(this.value.length, this.value.length)">
                                 </div>
                                 <div class="btn-group">
                                     <button type="submit" class="btn-save">Save</button>

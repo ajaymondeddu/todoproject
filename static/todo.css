@@ -6,12 +6,14 @@ body{
 
 .heading{
     color: #0F172A;
+    margin-top: 0px;
+    margin-bottom: 5px;
 }
 
 .task-display{
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 20px;
 }
 
 .todo{
@@ -20,7 +22,7 @@ body{
     justify-content: center;
     align-items: center;
     width: max-content;
-    max-width: 100%;
+    max-width: 700px;
     margin: 0 auto;
     border: 1px solid #FFFFFF;
     box-shadow: 0 0 5px rgb(96,96,96,0.6);
@@ -72,6 +74,9 @@ body{
     box-shadow: 0 0 2px rgb(0,0,0,0.5);
     padding: 5px 10px;
     border-radius: 4px;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+
 }
 .task-actions{
     display: flex;
