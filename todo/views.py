@@ -27,3 +27,12 @@ def update_task(request, id):
         return redirect('todo')
     titles = Task.objects.all()
     return render(request, 'todo.html', { 'titles':titles, 'edit_id' : id })
+
+
+
+def delete_task(request, id):
+    task = get_object_or_404(Task, id=id)
+    task.delete()
+    return redirect('todo')
+
+
