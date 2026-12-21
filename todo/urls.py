@@ -1,7 +1,8 @@
 
 from django.urls import path
-from .views import welcome
+from .views import Todo_form, update_task
 
 urlpatterns = [
-    path('',welcome)
+    path('',Todo_form, name="todo"),
+    path('update/<int:id>/', update_task, name="update")
 ]

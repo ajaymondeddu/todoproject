@@ -18,10 +18,45 @@
 <body>
     <main class='todo'>
         <h1 class="heading">My Todo List</h1>
-         <form action="" method="POST" class="todo-form">
-            <input type="text" name="title" placeholder="Add Task..." required>
-            <button type="submit">Add</button>
-        </form>
+        <div class="todo-form">
+            <form action="" method="POST" class="form">
+                {% csrf_token %}
+                <input type="text" name="title" placeholder="Add Task..." required>
+                <button type="submit">Add</button>
+            </form>
+        </div>
+
+        <div class="task-display">
+            
+            {% for task in titles %}
+                <div class="task-row">
+                    {% if edit_id == task.id %}
+                        <div>
+                            <form action="{% url 'update' task.id %}" method="POST" class="edit-form">
+                                {% csrf_token %}
+                                <div>
+                                    <input class="update-text" type="text" name="title" value="{{ task.title }}" required>
+                                </div>
+                                <div class="btn-group">
+                                    <button type="submit" class="btn-save">Save</button>
+                                    <a href="{% url 'todo' %}" class="btn-cancel">Cancel</a>
+                                </div>
+                            </form>
+                        </div>
+                    {% else %}
+                        <div class="task-actions">
+                            <div>
+                                <p class="task-text">{{ task }}</p>
+                            </div>
+                            <div class="btn-group">
+                                <a href="{% url 'update' task.id %}" class="btn-update">Update</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </div>
+                        </div>
+                    {% endif %}
+                </div>
+            {% endfor %}
+        </div>
     </main>
 </body>
 </html>

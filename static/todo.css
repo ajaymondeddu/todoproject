@@ -8,6 +8,12 @@ body{
     color: #0F172A;
 }
 
+.task-display{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
 .todo{
     display: flex;
     flex-direction: column;
@@ -17,23 +23,22 @@ body{
     max-width: 100%;
     margin: 0 auto;
     border: 1px solid #FFFFFF;
-    /* box-shadow: 0 0 5px rgb(96,96,96,0.6); */
+    box-shadow: 0 0 5px rgb(96,96,96,0.6);
     border-radius: 10px;
     margin-top: 20px;
     padding: 20px;
-    background-color: gray;
+    /* background-color: gray; */
 }
 
-.todo-form{
+.form{
     display: flex;
     gap: 8px;
 }
 
-.todo-form input{
+.form input{
     padding: 4px 10px;
     border-radius: 5px;
-    border: none;
-    /* border: 1px solid rgb(96,96,96,0.6); */
+    border: 1px solid rgb(96,96,96,0.6);
     margin-right: 15px;
     cursor: pointer;
     font: inherit;
@@ -41,7 +46,7 @@ body{
     width: 300px;
 }
 
-.todo-form button{
+.form button{
     padding: 4px 10px;
     border-radius: 5px;
     border: 1px solid rgb(96,96,96,0.6);
@@ -51,6 +56,132 @@ body{
     font-size: 13px;
     font-weight: bold;
     cursor: pointer;
+}
+
+.todo-form{
+    margin-bottom: 20px;
+}
+
+/* update delete buttons css */
+
+
+
+.task-text{
+    margin: 0;
+    margin-right: 10px;
+    box-shadow: 0 0 2px rgb(0,0,0,0.5);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+.task-actions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-update{
+    text-decoration: none;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 2px rgb(24, 24, 181);
+    border-radius: 4px;
+    padding: 4px 10px;
+    /* margin-right: 5px; */
+}
+
+.btn-delete{
+    text-decoration: none;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 2px rgb(166, 18, 18);
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+
+.btn-update:hover{
+    color: rgb(24, 24, 181);
+    background-color: rgb(24, 24, 181);
+    color: whitesmoke;
+}
+.btn-delete:hover{
+    color: rgb(166, 18, 18);
+    background-color: rgb(166, 18, 18);
+    color: whitesmoke;
+}
+
+
+.btn-group{
+    display: flex;
+    gap: 8px;
+}
+
+.btn-update,
+.btn-save,
+.btn-cancel,
+.btn-delete {
+    width: 70px;
+    text-align: center;
+    box-sizing: border-box;
+}
+/* save cancel buttons css */
+
+.edit-form{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.update-text{
+    background-color: transparent;
+    font: inherit;
+    margin-right: 10px;
+    box-shadow: 0 0 2px rgb(0,0,0,0.5);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+}
+
+
+.btn-save{
+    border: none;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 2px rgb(24, 24, 181);
+    border-radius: 4px;
+    padding: 4px 10px;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.btn-save:hover{
+    color: rgb(24, 24, 181);
+    background-color: rgb(24, 24, 181);
+    color: whitesmoke;
+}
+
+
+.btn-cancel{
+    text-decoration: none;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 2px rgb(166, 18, 18);
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+
+.btn-cancel:hover{
+    color: rgb(166, 18, 18);
+    background-color: rgb(166, 18, 18);
+    color: whitesmoke;
 }
 
 
